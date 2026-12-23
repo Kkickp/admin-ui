@@ -124,7 +124,7 @@ function MainLayout(props) {
             </div>
             <div className="flex items-center">
               <div className="me-10">
-                <NotificationsIcon className="text-primary scale-110" />
+                <NotificationsIcon className="text-primary scale-110 animate-bounce cursor-pointer" />
               </div>
               <div className="w-full max-w-xs">
                 <Input
